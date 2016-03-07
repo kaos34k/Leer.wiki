@@ -1,0 +1,1 @@
+librearias : http://www.frontendo.com/2015/07/10-utiles-librerias-javascript-parte-1.html
